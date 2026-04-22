@@ -1,2 +1,2 @@
 sky is blue
-rose are red 
+rose are black.
